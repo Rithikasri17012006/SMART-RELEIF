@@ -32,7 +32,7 @@ export const disasters: Disaster[] = [
     verificationStatus: 'Satellite Confirmed',
     createdAt: '2024-01-18T08:00:00Z',
     updatedAt: '2024-01-21T12:00:00Z',
-    images: ['https://images.pexels.com/photos/127090/pexels-photo-127090.jpeg'],
+    images: ['https://media.assettype.com/deccanherald%2F2025-07-05%2F5qgztxtt%2Ffile7r0xd4sczhz183ryuni9.jpg?w=undefined&auto=format%2Ccompress&fit=max'],
     ngoPartner: 'Mountain Rescue Trust'
   },
   {

@@ -20,7 +20,7 @@ const EducationPage: React.FC = () => {
       excerpt: 'Learn how to prepare your family and home for natural disasters common in India.',
       category: 'Preparedness',
       readTime: '8 min read',
-      image: 'https://images.pexels.com/photos/73833/worms-eye-view-shot-of-shelves-73833.jpeg'
+      image: 'https://uppcsmagazine.com/wp-content/uploads/2025/01/output-27.jpg'
     },
     {
       id: 2,
